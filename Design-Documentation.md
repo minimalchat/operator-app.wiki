@@ -4,6 +4,11 @@ These pages are intended to elaborate on the design decisions and feature-set bu
 <td colspan="2"><h2>Wireframes</h2>
 <img src="http://mnml.chat/images/wireframe-operator.png" /></td>
 </tr></table> 
+<table><tr>
+<td colspan="2"><h2>Responsive Functionality</h2>
+<img src="http://mnml.chat/images/wireframe-responsive.png" /><br />
+<img src="http://mnml.chat/images/wireframe-responsive-menu.png" /></td>
+</tr></table> 
 
 ### Terminology
 **User**
